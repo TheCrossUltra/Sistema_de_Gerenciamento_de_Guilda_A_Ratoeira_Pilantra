@@ -48,7 +48,7 @@ RF08 – Manter um ranking dos membros baseado no desempenho.
 
 RF09 – Permitir consulta às informações da guilda e histórico de missões.
 
-5. Requisitos Não Funcionais (RNF)
+### 5. Requisitos Não Funcionais (RNF)
 
 RNF01 – O sistema deve ser acessível via navegador web.
 
@@ -62,7 +62,7 @@ RNF05 – Os dados devem ser persistidos em banco de dados relacional.
 
 RNF06 – O sistema deve ser desenvolvido utilizando boas práticas de codificação e organização em camadas.
 
-6. Regras de Negócio (RN)
+### 6. Regras de Negócio (RN)
 
 RN01 – Apenas o líder da guilda pode aprovar novos membros.
 
@@ -74,7 +74,7 @@ RN04 – Recompensas são liberadas apenas após a conclusão da missão.
 
 RN05 – O ranking dos membros deve ser atualizado automaticamente conforme o desempenho.
 
-7. Premissas e Restrições
+### 7. Premissas e Restrições
 
 O sistema será desenvolvido inicialmente como aplicação web.
 
@@ -82,6 +82,6 @@ A autenticação será baseada em perfis de usuário.
 
 O projeto visa fins educacionais e de demonstração técnica.
 
-8. Considerações Finais
+### 8. Considerações Finais
 
 Este documento serve como base para as etapas de modelagem, desenvolvimento, testes e manutenção do sistema, podendo ser ajustado conforme a evolução do projeto.
